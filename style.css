@@ -536,7 +536,7 @@
     font-style: normal;
 }
 /* Note from class: media queries are always at the bottom of the css files so the files can be read correctly */
-@media screen and (max-width: 768px){
+@media screen and (max-width: 1200px){
                 .container {
                     display: flex;
                     flex-direction: row;
