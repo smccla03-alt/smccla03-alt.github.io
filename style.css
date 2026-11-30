@@ -1,5 +1,31 @@
-/* These are the styles for the quote and normal text. */
-.quote {
+/* Reminder to Commit and Push once I get Wifi again. */
+                    /*Global Typography Styles*/
+.h1 {
+    background-color: #D9D9D9;
+    color: #000000;
+    font-family: "Dai Banna SIL";
+    font-size: 4rem;
+    font-weight: 400;
+    line-height: normal;
+    margin: 0;
+}
+.h2 {
+    background-color: #D9D9D9;
+    color: #000000;
+    font-family: "Dai Banna SIL";
+    font-size: 3rem;
+    font-weight: 400;
+    line-height: normal;
+    margin: 0;
+}
+.h3 {
+    background-color: #D9D9D9;
+    color: #000000;
+    font-family: "Dai Banna SIL";
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: normal;
+}.quote {
     color: #000000;
     background-color: #D9D9D9;
     font-family: "Dai Banna SIL";
@@ -23,17 +49,6 @@
 .normaltext:hover {
     background-color: #0F1264;
     color: #fff;
-}   
-.copyright {
-    color: #000;
-    text-align: end;
-    font-family: "Open Sans";
-    font-size: 1rem;
-    font-style: normal;
-    font-weight: 400;
-    line-height: normal;
-    justify-content: end;
-    flex-grow: end;
 }
 .text-overlay{
     color: white;
@@ -44,7 +59,7 @@
     font-weight: 700;
     line-height: normal;
 }
-                    /* These are the styles for the lower image. */
+                    /*Images*/
 .lower-image {
     box-sizing: border-box;
     width: 100%;
@@ -58,30 +73,88 @@
     background-size: cover;
     background-position: center;
 }
-                    /* These are the hero images. */
+/* These are the styles for the images. */
+.imgvertical {
+    width: 400px;
+    height: 600px;
+}
+.imghorizontal{
+    width: 600px;
+    height: 400px;
+    display: right;
+    direction: right;
+}
 .hero-image {
+    min-height: 312px;
+    background-image: url("./assets/IMG_7984.jpg");
+    background-size: cover;
+    background-position: center;
+    border: 18px solid #D9D9D9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 100%;
     aspect-ratio: 389/109;
     padding: 0px;
     margin: 45px 0px 0px 0px;
     border: 30px solid #0F1264;
     box-sizing: border-box;
-    background: url(./assets/IMG_7984.jpg);
     position: relative; 
     background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
 }
-.hero-image {
-    position: relative;
+                    /*Homepage*/
+.home-layout {
+    display: flex;
+    gap: 24px;
+    padding: 20px 32px;
+    background-color: #D9D9D9;
+    min-height: 100vh;
+}
+.current-works {
+    flex: 0.9;
+    background-color: #718365;
+    padding: 34px 26px;
+}
+.current-works h2 {
+    background-color: #D9D9D9;
+    padding: 16px;
+    margin: 0;
+    font-family: "Droid Serif", serif;
+    font-size: 18px;
+    font-weight: normal;
+}
+/* Hero panel */
+.hero-panel {
+    flex: 1.1;
+    background-color: #34386F;
+    padding: 34px 26px;
 }
 .hero-content {
+    text-align: center;
+    padding: 20px;
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
     text-align: center;
     color: white;
+}
+.hero-content h1 {
+    color: white;
+    font-family: "Droid Serif", serif;
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 36px;
+}
+.contact-button {
+    display: inline-block;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 12px;
+    padding: 5px 35px;
+    font-family: "Open Sans", sans-serif;
+    font-size: 22px;
 }
 .hero-content h1 {
     font-family: "Dai Banna SIL";
@@ -102,7 +175,39 @@
 .hero-content a:hover {
     color: #000000;
 }
-                    /* These are the styles for the projects. */
+                    /*Project section and gallories*/
+.work-list {
+    background-color: #D9D9D9;
+    padding: 0 14px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.work-list a {
+    background-color: #FFFFFF;
+    color: #111111;
+    border: 9px solid #34386F;
+    border-radius: 9px;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+}
+/*Added to artworks that are being currently published since 2026*/
+.magazineacceptance {
+    color: #000;
+    font-family: "Open Sans";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 400px;
+    height: 76px;
+    background: #D9D9D9;
+    border-radius: 20px;
+}
+/* These are the styles for the projects. */
 .current_projects {
     background: #8589B9;
     padding: 30px;
@@ -110,8 +215,9 @@
     display: flex;
     gap: 2rem;
     padding: 2rem;
+    flex-direction: row;
 }
-.current_projects a {
+.current_projects h1 {
     text-decoration: none;
     color: #000000;
 }
@@ -139,6 +245,18 @@
     font-weight: 400;
     line-height: normal;
 }
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    align-items: start;
+}
+.project-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
 .project {
     background-color: #D9D9D9;
     color: #0b0909;
@@ -162,29 +280,42 @@
     margin: 0;
     line-height: 1.4;
 }
-.download-link {
-    display: inline-block;
-    margin-top: 1rem;
-    padding: 0.5rem 1rem;
-    background-color: #0F1264;
-    color: #fff;
-    text-decoration: none;
-    border-radius: 4px;
-    font-family: "Dai Banna SIL";
-    font-size: 1rem;
+                    /* Current Projects */
+.project-section {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 30px;
+    background-color: #898BB8;
+    padding: 16px 36px;
+    align-items: start;
+    min-height: 350px;
 }
-                    /* These are the styles for the images. */
-.imgvertical {
-    width: 400px;
-    height: 600px;
+                    /* Project description */
+.project-description h2 {
+    font-family: "Droid Serif", serif;
+    font-size: 24px;
+    font-weight: normal;
+    margin: 8px 0 4px;
 }
-.imghorizontal{
-    width: 600px;
-    height: 400px;
-    display: right;
-    direction: right;
+.project-status {
+    font-size: 12px;
+    margin: 0 0 12px;
 }
-                    /* These are the styles for the logo and social media icons. */
+.project-description p {
+    font-family: "Droid Serif", serif;
+    font-size: 15px;
+    line-height: 1.35;
+}
+                    /* Project image */
+.project-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    background-color: white;
+    border: 1px solid #333333;
+    display: block;
+}
+                    /*Logo and Icons*/
 .logo-img{
     width: 10rem;
     height: 10rem;
@@ -235,48 +366,7 @@
     align-items: center;
     gap: 2.63rem;
 }
-                    /* These are the styles for the headings? IDK if they are needed or not. */
-.h1 {
-    background-color: #D9D9D9;
-    color: #000000;
-    font-family: "Dai Banna SIL";
-    font-size: 4rem;
-    font-weight: 400;
-    line-height: normal;
-    margin: 0;
-}
-.h2 {
-    background-color: #D9D9D9;
-    color: #000000;
-    font-family: "Dai Banna SIL";
-    font-size: 3rem;
-    font-weight: 400;
-    line-height: normal;
-    margin: 0;
-}
-.h3 {
-    background-color: #D9D9D9;
-    color: #000000;
-    font-family: "Dai Banna SIL";
-    font-size: 2rem;
-    font-weight: 400;
-    line-height: normal;
-}
-                    /* These are the styles for the header and footer because there has to be somebody in charge. */
-.header {
-    color: #000000;
-    text-align: center;
-    font-family: "Open Sans";
-    font-size: 32px;
-    font-style: normal;
-    font-weight: 400;
-    line-height: normal;
-    display: flex;
-    flex-direction: row;
-    justify-content: start;
-    align-items: center;
-    gap: 2.63rem;
-}
+/*Header and Nagivation*/
 .container {
     display: flex;
     flex-direction: row;
@@ -295,25 +385,22 @@
     background: #FFF;
     border-radius: 20px;
 }
-.magazineacceptance {
-    color: #000;
-    font-family: "Open Sans";
-    font-size: 48px;
-    font-style: normal;
-    font-weight: 400;
-    line-height: normal;
-    width: 400px;
-    height: 76px;
-    background: #D9D9D9;
-    border-radius: 20px;
-}
-                    /* These are for the header/ navigation links because I got lost. */
 .site-header {
     background-color: #D9D9D9;
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 10px 30px;
+    color: #000000;
+    text-align: center;
+    font-family: "Open Sans";
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    flex-direction: row;
+    justify-content: start;
+    gap: 2.63rem;
 }
 .nav-links {
     background-color: #D9D9D9;
@@ -336,7 +423,7 @@
     height: 100vh;
     background-color: #ff0000;
     z-index: 1;
-}   
+}
 .hamburger {
     display: none;
     color:#ff0000;
@@ -350,7 +437,7 @@
     top: 20px;
     right: 20px;
 }
-                    /* These are for the footer links. */
+/*Da Footer*/
 .footer {
     position: relative;
     min-height: 400px;
@@ -358,6 +445,13 @@
     padding: 2rem;
     box-sizing: border-box;
     font-family: "Open Sans";
+    background-color: #34386F;
+    color: white;
+    padding: 40px 50px 30px;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 .footer-logo {
     width: 10rem;
@@ -372,22 +466,61 @@
     font-size: 1rem;
     font-style: normal;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     box-sizing: border-box;
     padding: 30px;
     margin: 0;
-    gap: 1rem;
+    gap: 20 px; 
     margin-top: 6rem;
     color: white;
 }   
 .footer-nav a {
     color: white;
     text-decoration: none;
+    font-family: "Open Sans", sans-serif;
+    font-size: 20px;
 }   
 .footer a {
     text-decoration: none;
     color: #000;
+}
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    margin: 25px 0;
+}
+.footer-socials img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+/*Functional Buttons*/
+.download-link {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #0F1264;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-family: "Dai Banna SIL";
+    font-size: 1rem;
+}
+                    /*Copyrights*/
+.copyright {
+    color: #000;
+    text-align: right;
+    font-family: "Open Sans", sans-serif;
+    font-size: 11 px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    justify-content: end;
+    flex-grow: end;
+    margin: 0;
 }
 /*Da fonts*/
 .open-sans {
@@ -402,12 +535,15 @@
     font-weight: 400;
     font-style: normal;
 }
-                    /* Note from class: media queries are always at the bottom of the css files so the files can be read correctly */
-            @media screen and (max-width: 768px){
+/* Note from class: media queries are always at the bottom of the css files so the files can be read correctly */
+@media screen and (max-width: 768px){
                 .container {
                     display: flex;
                     flex-direction: row;
                     gap: 1.5rem;
+                }
+                .current_projects {
+                    flex-direction: column;
                 }
                 .projects {
                     flex-direction: column;
@@ -483,4 +619,71 @@
                 .closex {
                     display: block;
                 }
-            }
+                .home-layout {
+                    flex-direction: column;
+                    padding: 16px;
+                }
+                .current-works,
+                .hero-panel {
+                    flex: auto;
+                    padding: 20px;
+                }
+                .hero-image {
+                    min-height: 280px;
+                    border-width: 12px;
+                }
+                .hero-content h1 {
+                    font-size: 24px;
+                    margin-bottom: 24px;
+                }
+                .contact-button {
+                    font-size: 18px;
+                    padding: 8px 24px;
+                }
+                .project-section {
+                    grid-template-columns: 1fr;
+                    padding: 20px;
+                    gap: 20px;
+                }
+                .project-image img {
+                    height: auto;
+                    max-height: 350px;
+                }
+                .project-section {
+                    grid-template-columns: 1fr;
+                    padding: 16px;
+                }
+                .project-section.reverse {
+                    grid-template-columns: 1fr;
+                }
+                .project-section.reverse .project-description,
+                .project-section.reverse .project-gallery {
+                    order: initial;
+                }
+                .project-gallery {
+                    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+                }
+                .site-footer {
+                    padding: 30px 20px;
+                    gap: 25px;
+                }
+                .footer-navigation {
+                    flex-direction: column;
+                    gap: 18px;
+                }
+                .footer-navigation a {
+                    font-size: 16px;
+                }
+                .footer-socials {
+                    gap: 45px;
+                    margin: 10px 0;
+                }
+                .footer-socials img {
+                    width: 40px;
+                    height: 40px;
+                }
+                .copyright {
+                    text-align: center;
+                    font-size: 10px;
+                }
+}
