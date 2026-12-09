@@ -492,22 +492,14 @@
     margin-top: 12px;
 }
                     /*Logo and Icons*/
-.logo-img{
+.logo-img {
     width: 5rem;
     height: auto;
     display: block;
     object-fit: contain;
 }
-.logo-container {
-    display: flex;
-    flex-direction: row;
-    gap: 2.63rem;
-}   
 .social-links {
     display: flex;
-    gap: 4rem;
-    bottom: 2rem;
-    flex-direction: row;
     justify-content: center;
     align-items: center;
     gap: 100px;
@@ -592,23 +584,24 @@
 }
 .navbar {
     display: none;
-    position: absolute;
-    top: 0;
-    left: 0;
+    background: #ff0000;
     width: 100vw;
     height: 100vh;
-    background-color: #ff0000;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
     z-index: 1;
 }
-.hamburger {
+.hamburger { 
     display: none;
-    color:#ff0000;
+    color: #000000;
     font-size: 20px;
 }
 .closex {
-    display: none;
-    font-size: 40%;
-    color: #ff0000;
+    font-size: 40px;
+    color: #00ff00;
     position: absolute;
     top: 20px;
     right: 20px;
@@ -616,23 +609,25 @@
 /*Da Footer*/
 .footer {
     background-color: #34386F;
-    color: white;
+    color: #FFFFFF;
     width: 100%;
-    min-height: 254px;
-    padding:  30px 35px 20px;
+    min-height: 237px;
+    padding: 25px 35px 15px;
     box-sizing: border-box;
-    font-family: "Open Sans", sans-serif;
-    min-height: 220px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    font-family: "Open Sans", sans-serif;
 }
 .footer-logo {
-    width: 10rem;
-    height: 10rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display:none;
+}
+.footer-logo img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 .footer-nav {
     display: flex;
@@ -642,10 +637,14 @@
     width: 100%;
 }   
 .footer-nav a {
+    background: transparent;
+    border: none;
+    padding: 0;
     color: #FFFFFF;
-    text-decoration: none;
     font-family: "Open Sans", sans-serif;
     font-size: 1rem;
+    text-decoration: none;
+    text-align: center;
 }
 /*Functional Buttons*/
 .download-link {
@@ -661,14 +660,10 @@
 }
                     /*Copyrights*/
 .copyright {
-    color: #ffffff;
+    color: #FFFFFF;
     text-align: right;
     font-family: "Open Sans", sans-serif;
-    font-size: 10px;
-    font-style: normal;
-    font-weight: 400;
-    line-height: normal;
-    justify-content: end;
+    font-size: 0.6rem;
     margin: 0;
 }
 /*Da fonts*/
@@ -746,20 +741,47 @@
                     padding: 8px 20px;
                 }
                 .site-header {
-                    flex-direction: column;
+                    display: flex;
                     align-items: center;
+                    justify-content: space-between;
+                    position: relative;
+                    padding: 10px 15px
+                }
+                .logo-img {
+                    width: 65px;
+                    height: auto;
                 }
                 .nav-links {
+                    display: none;
+                    position: absolute;
+                    top: 100%;
+                    left: 0;
+                    width: 100%;
+                    box-sizing: border-box;
+                    background-color: #D9D9D9;
+                    padding: 15px;
                     flex-direction: column;
-                    gap: 1rem;
+                    align-items: center;
+                    gap: 12px;
+                    z-index: 1000;
                 }
-                .about-title h1 {
-                font-size: 2rem;
+                .nav-links.menu-open {
+                    display: flex;
                 }
                 .about-intro {
                     grid-template-columns: 1fr;
                     gap: 20px;
                     padding: 20px;
+                }
+                .nav-links a {
+                    display: block;
+                    width: 100%;
+                    box-sizing: border-box;
+                    text-align: center;
+                    padding: 10px;
+                    color: #000000;
+                    text-decoration: none;
+                    font-size: 1.1rem;
                 }
                 .about-portrait {
                     display: flex;
@@ -792,58 +814,90 @@
                 }
                 .footer {
                     background-color: #D9D9D9;
-                    color: #000000;
-                    min-height: auto;
-                    padding: 20px 12px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    padding: 15px 12px;
+                    gap: 10px;
                 }   
                 .footer-logo {
                     display: block;
-                    width: 100px;
+                    width: 65px;
+                    height: auto;
+                    max-width: 65%;
+                    margin: 0 auto 10px;
+                }
+                .footer-logo img {
+                    display: block;
+                    width: 60px;
+                    height: auto;
+                    max-width: 65px;
                     margin: 0 auto;
                 }
                 .footer-nav {
                     display: flex;
-                    flex-wrap: wrap;
-                    justify-content: center;
-                    gap: 1.5rem 2rem;
-                    margin-top: 2rem;
                     flex-direction: column;
+                    align-items: stretch;
+                    width: 100%;
+                    gap: 8px;
                 }
                 .footer-nav a {
-                    font-size: 1rem;
+                    display: block;
+                    width: 100%;
+                    box-sizing: border-box;
+                    padding: 7px;
+                    background-color: #FFFFFF;
+                    color: #000000;
+                    border: 8px solid #34386F;
+                    font-family: "Open Sans", sans-serif;
+                    text-align: center;
+                    text-decoration: none;
+                    border-radius: 14px;
                 }
                 .social-links {
-                    position: static;
-                    justify-content: center;
-                    gap: 3rem;
-                    margin-top: 2rem;
+                    display: none;
                 }
                 .social-links img {
                     width: 40px;
                 }
                 .copyright {
-                    position: static;
+                    color: #000000;
                     text-align: center;
-                    font-size: 0.6rem;
-                    margin: 0;
-                    color:#000000
+                    font-family: "Open Sans", sans-serif;
+                    font-size: 0.85rem;
+                    margin-top: 5px;
                 }
                 .navbar {
                     display: block;
-                    position: absolute;
+                    position: relative;
                     top: auto;
                     left: auto;
                     right: auto;
                     bottom: auto;
                     width: auto;
                     height: auto;
-                    background-color: none;
+                    background: none;
                 }
                 .hamburger {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+                    width: 42px;
+                    height: 30px;
+                    padding: 0;
+                    border: none;
+                    background: transparent;
+                    cursor: pointer;
+                }
+                .hamburger span {
                     display: block;
+                    width: 100%;
+                    height: 4px;
+                    background-color: #000000;
+                    border-radius: 3px;
                 }
                 .closex {
-                    display: block;
+                    display: none;
                 }
                 .home-layout {
                     grid-template-columns: 1fr;
@@ -919,9 +973,5 @@
                 .footer-socials img {
                     width: 40px;
                     height: 40px;
-                }
-                .copyright {
-                    text-align: center;
-                    font-size: 10px;
                 }
 }   
