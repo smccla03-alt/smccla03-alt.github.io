@@ -11,17 +11,15 @@
     <!-- CSS -->
     <link rel="stylesheet" href="../style.css">
     <!-- JavaScript -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script>
-        $(document).ready(function() {
-            $(".hamburger").click(function() {
-                $(".navbar").slideToggle();
-            });
-            $(".closex").click(function() {
-                $(".navbar").fadeOut();
-            });
-        });
-    </script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        () => {
+            $(".hamburger").click(() => $(".navbar").slideToggle());
+            $(".closex").click(() => $(".navbar").fadeOut());
+        }
+    )
+</script>
 </head>
 <body>
 <!-- header -->
@@ -36,46 +34,83 @@
         <a href="../newspaperandmagazinedesign">Newspaper and Magazine Design</a>
     </div>
 </header>
-<h1>Risography</h1>
-<br>
+<main class="project-page">
+    <!-- PAGE TITLE -->
+    <section class="project-title">
+        <h1>Risography</h1>
+    </section>
 <!-- Current Riso Project -->
-<div class="current_projects">
-    <h3>Riso Class Calender</h3>
-        <p>This was a part collaborative project of 12 students and one professor. I was given the opportunity to make a calendar cover for the Risography class using four colors.</p>
-            <img class="imgvertical" src="../assets/RisoCalendarCover.jpg" alt="Riso Poster"/>
-            <img class="imgvertical" src="../assets/RisoCalendarCoverback.jpg" alt="Riso Poster"/>
-</div>
+<section class="project-hero">
+        <div class="project-text">
+            <h2>Risograph Class Calendar</h2>
+            <p>This was a collaborative project involving 12 students and one professor. I had the opportunity to design a calendar cover for the Risography class using four different ink colors.</p>
+        </div>
+        <div class="project-image">
+            <div class="project-gallery">
+                <img src="../assets/RisoCalendar Cover.jpg" alt="Front cover of the Risograph class calendar">
+                <img src="../assets/RisoCalendar Coverback.jpg" alt="Back cover of the Risograph class calendar">
+            </div>
+        </div>
+    </section>
 <!-- projects for Risography -->
-<div class="project">
-    <div class="project">
-        <h3>Collages</h3>
-        <p>These were collaborative projects. Working with either one student or a group of cohorts, learning about the Risograph machine.</p>
-            <img class="imghorizontal" src="../assets/CollageClass1.1.jpg" alt="Class Collage"/>
-            <img class="imgvertical" src="../assets/Collage1.1.jpg" alt="Partner Collage"/>
-    </div>
-    <div class="project">
-        <h3>Hawaii Stamp Posters</h3>
-        <p>Based on Hawaiian postage stamps but reimagined for a modern audience as if Hawaii still has its own Kingdom. This poster was a part of a series with four other collaborators creating an Exhibit of Stamps, called the Phaidon Museum. The exhibit was to show how stamps are a product of utility design.</p>
-            <img class="imghorizontal" src="../assets/PostageMockup.jpg" alt="Hawaii Stamp Mockup"/>
-            <img class="imgvertical" src="../assets/HawaiiStampRiso.jpg" alt="Hawaii Stamp Poster"/>
-    </div>
-    <div class="project">
-        <h3>Sally Found Seashells by the Seashore</h3>
-        <p> Based on the classic children's rhyme, reimagined with a modern aesthetic and the Risograph printing technique. It is a made as a small zine with a poster on the back.</p>
-            <img class="imghorizontal"src="../assets/Sally Found a Seashell Final.jpg" alt="Sally Found a Seashell"/>
-            <img class="imgvertical" src="../assets/Pūpū.jpg" alt="Pūpū"/>
-    </div>
-    <div class="project">
-        <h3>This is Water Cover</h3>
-        <p>The cover of This is Water by David Foster Wallace commencement speech was Riso printed using bright red and medium blue on speckle paper. I used different opacities of bright red and medium blue to create a small layering effect of the letters overlapping each other while emphasizing "Water" and used contrasting colors to emphasize about the two different parts of the commencement speech.</p>
-            <img class="imghorizontal" src="../assets/ThisIsWaterRisoCover.jpg" alt="This is Water Cover"/>
-    </div>
-    <div class="project">
-        <h3>Scissor Tails</h3>
-        <p>This work required two different colors that could merge into one totally different color. I used orange and purple to merge into a burgundy color towards the center. This assignment was used to create four swallow tail birds surrounded by art nouveau boarder and flower motif. Spectrolite was used to separate the artwork into two different colors to mimic a graduation between the two colors. Various other color combinations have been used. Such as hunter green with flat gold and orange with teal.</p>
-            <img class="imgvertical" src="../assets/Scissor Tail.jpg" alt="Scissor Tail"/>
-    </div>
-</div>
+    <!-- COLLAGES -->
+    <section class="project-section">
+        <div class="project-text">
+            <h2>Collages</h2>
+            <p>These were collaborative projects completed with individual students and groups of classmates. Through these exercises, we explored the capabilities of the Risograph machine and learned how to combine imagery, layers, and colors.</p>
+        </div>
+        <div class="project-gallery">
+            <img src="../assets/CollageClass1.1.jpg" alt="Collaborative class collage">
+            <img src="../assets/Collage1.1.jpg" alt="Collaborative partner collage">
+        </div>
+    </section>
+<!-- Hawai'i Stamp Posters -->
+    <section class="project-section">
+        <div class="project-text">
+            <h2>Kingdom of Hawai'i Stamp Posters</h2>
+            <p>Inspired by historical Hawaiian postage stamps, this poster series reimagines the stamps for a modern audience, imagining a world where Hawai'i still has its own Kingdom.</p>
+            <p>The project was part of a collaborative exhibition called the Phaidon Museum, developed with four other designers. The exhibition explored stamps as an example of utility design.</p>
+        </div>
+        <div class="project-gallery">
+            <img src="../assets/PostageMockup.jpg" alt="Mockup of the Kingdom of Hawai'i stamp poster">
+            <img src="../assets/HawaiiStampRiso.jpg" alt="Risograph printed Kingdom of Hawai'i stamp poster">
+        </div>
+    </section>
+<!-- Sally Found Seashells -->
+    <section class="project-section">
+        <div class="project-text">
+            <h2>Sally Found Seashells by the Seashore</h2>
+            <p>Based on the classic children's rhyme, this project reimagines the story through a modern visual aesthetic and the Risograph printing process. The project takes the form of a small zine with a poster on the back. </p>
+        </div>
+        <div class="project-gallery">
+            <img src="../assets/Sally Found a Seashell Final.jpg" alt="Sally Found Seashells zine">
+            <img src="../assets/Pūpū.jpg" alt="Pūpū illustration from the zine">
+        </div>
+    </section>
+<!-- This is Water -->
+    <section class="project-section">
+        <div class="project-text">
+            <h2>This Is Water Cover</h2>
+            <p>The cover for This Is Water by David Foster Wallace was printed using bright red and medium blue ink on speckled paper.</p>
+            <p>I experimented with different ink opacities to create a layering effect as the letters overlap. The design emphasizes the word "Water" and uses contrasting colors to distinguish two different parts of the commencement speech.</p>
+        </div>
+        <div class="project-image">
+            <img src="../assets/ThisIsWaterRisoCover.jpg" alt="Risograph printed This Is Water book cover">
+        </div>
+    </section>
+<!-- Scissor Tail Nouveau -->
+    <section class="project-section">
+        <div class="project-text">
+            <h2>Scissor Tail Nouveau</h2>
+            <p>This assignment explored how two different ink colors could overlap and merge to create a completely different color. I used orange and purple to create a burgundy tone where the colors meet.</p>
+            <p>The artwork features four swallow tail birds surrounded by an Art Nouveau border and floral motifs. I used Spectrolite to separate the artwork into two color layers, creating a gradual transition between the inks. I also experimented with other color combinations, including hunter green with flat gold and orange with teal.</p>
+        </div>
+        <div class="project-gallery">
+            <img src="../assets/Scissor Tail.jpg" alt="Scissor Tail bird illustration printed with Risograph">
+            <img src="../assets/Scissor_tail_3.jpg" alt="Scissor Tail bird illustration printed with Risograph">
+        </div>
+    </section>
+</main>
 <footer class="footer">
     <nav class="footer-nav">
         <a href="../homepage">Home</a>

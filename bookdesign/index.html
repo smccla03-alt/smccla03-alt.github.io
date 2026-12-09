@@ -11,17 +11,15 @@
     <!-- CSS -->
     <link rel="stylesheet" href="../style.css">
     <!-- JavaScript -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script>
-        $(document).ready(function() {
-            $(".hamburger").click(function() {
-                $(".navbar").slideToggle();
-            });
-            $(".closex").click(function() {
-                $(".navbar").fadeOut();
-            });
-        });
-    </script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        () => {
+            $(".hamburger").click(() => $(".navbar").slideToggle());
+            $(".closex").click(() => $(".navbar").fadeOut());
+        }
+    )
+</script>
 </head>
 <body>
 <!-- header -->
