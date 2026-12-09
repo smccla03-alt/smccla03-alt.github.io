@@ -1,37 +1,32 @@
 <!DOCTYPE html>
 <head>
-    <title>Samantha McClain's Portfolio Site</title>
-<!-- Google Fonts -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samantha McClain's Portfolio Site</title>
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dai+Banna+SIL:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" 
+    <link href="https://fonts.googleapis.com/css2?family=Dai+Banna+SIL:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
     rel="stylesheet">
-<!-- CSS -->
+    <!-- CSS -->
     <link rel="stylesheet" href="../style.css">
-<!-- JavaScript -->
-    <script type="text/javascript" src="https://code.jquery.com/jquery-1.11.0.min.js"></script>
-<script type="text/javascript" src="https://code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-<script>
-    $("document").ready(
-        function() {
-            $(".hamburger").click(() => $(".navbar").slideToggle());
-            $(".closex").click(() => $(".navbar").fadeOut());
-        }
-    )
-</script>
-<body>
-    <div class=navbar>
-    <!-- Other navbar stuff like your page links -->    
-    <div class="closex">&#x2715;</div>
-</div>
-<div class=hamburger>&#9776;</div>
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $(".hamburger").click(function() {
+                $(".navbar").slideToggle();
+            });
+            $(".closex").click(function() {
+                $(".navbar").fadeOut();
+            });
+        });
+    </script>
 </head>
+<body>
 <!-- header -->
 <header class="site-header">
-    <a href="./index.html">
-        <img src="../assets/Logo.png" class="logo-img" alt="Samantha McClain logo">
-    </a>
+    <a href="../index.html"> <img src="../assets/Logo.png" class="logo-img" alt="Samantha McClain logo"> </a>
     <div class="nav-links">
         <a href="../homepage">Home</a>
         <a href="../about">About</a>
@@ -41,40 +36,57 @@
         <a href="../newspaperandmagazinedesign">Newspaper and Magazine Design</a>
     </div>
 </header>
-<h1 class="h1"> Book Design</h1>
-<br>
+<main class="project-page">
+<!-- PAGE TITLE -->
+    <section class="project-title">
+        <h1>Book Design</h1>
+    </section>
 <!-- Current Book Project -->
-<div class="current_projects">
-    <h3>Coloring Book</h3>
-        <p>I was commissioned by my sister to work on a coloring book based on scriptures my great grandma had memorized. She intended to gift it to my mother for Christmas. The theme is based on scenery and items of Hawaii.</p>
-        <img class="imgvertical" src="../assets/Turtle Color Page.png"/>
-</div>
-<!-- projects for Book Design -->
-<div class="project">
-    <div class="project">
-        <h3 class="h3">This is Water</h3>
-        <p>This was a booklet designed after the speech This is Water by Foster David Wallace. This project was for Typography II with professor Alice Lee. We use different typography formats inside the booklet.</p>
-            <img class="imgvertical" src="../assets/Free_3_Book_Mockup.jpg"/>
-        <br>
-        <a class="download-link" href="../assets/McClain_Samantha_Finalized.pdf" target="_blank" download> Download This is Water (PDF)</a>
-    </div>
-    </div class="project">
-    <div class="project">
-        <h3 class="h3">Fable and Blurb</h3>
-        <p> Worked in a classroom with 18 people working in different roles to complete this book based on fables and the theme we selected is anatomy. My role was to create four different spreads with the fable selected for me, then illustrate them with imagery from an anatomy textbook. My role was to also create the cross stitching animals and two organs for the book. I created my own cross stitch pattern for the animals and worked with another student to create the organs.</p>
-            <img class="imghorizontal" src="../assets/F25_fable_blurb-mcclain.jpg"/>
-            <img class="imghorizontal" src="../assets/F25_fable_blurb-mcclain_Page_3.jpg"/>
-            <img class="imghorizontal" src="../assets/F25_fable_blurb-mcclain_Page_4.jpg"/>
-    </div>
-    </div class="project">
-    <div class="project">
-        <h3 class="h3">Square Reduction</h3>
-        <p>I was tasked to create a book based on the theme of square reduction. My role was to design the layout and create illustrations that would represent the concept of reducing shapes to their most basic forms. We picked an object form our home and I choose my ceramic owl for this project.</p>
-            <img class="imgvertical" src="../assets/SRCover.jpg" class="img"/>
-        <br>
-        <a class="download-link" href="../assets/SquareReduction_SamanthaMcClain.pdf" target="_blank" download> Download Square Reduction (PDF)</a>
-    </div>
-</div>
+    <section class="project-hero">
+        <div class="project-text">
+            <h2>Coloring Book</h2>
+            <p>I was commissioned by my sister to work on a coloring book based on scriptures my great grandma had memorized. She intended to gift it to my mother for Christmas. The theme is based on scenery and items of Hawaii.</p>
+        </div>
+        <div class="project-image">
+            <img src="../assets/Turtle Color Page.png" alt="Hawaiian themed turtle coloring book illustration">
+        </div>
+    </section>
+                    <!-- projects for Book Design -->
+<!-- This is Water Project -->
+    <section class="project-section">
+        <div class="project-text">
+            <h2>This is Water</h2>
+            <p>This was a booklet designed after the speech This Is Water by David Foster Wallace. This project was for Typography II with Professor Alice Lee. We used different typographic formats throughout the booklet.</p>
+            <a class="download-link" href="../assets/McClain_Samantha_Finalized.pdf" download> Download This Is Water (PDF) </a>
+        </div>
+        <div class="project-image">
+            <img src="../assets/Free_3_Book_Mockup.jpg" alt="This Is Water book design mockup">
+        </div>
+    </section>
+<!-- Fable and Blurb Project -->
+    <section class="project-section">
+        <div class="project-text">
+            <h2>Fable and Blurb</h2>
+            <p>I worked in a classroom with 18 people, each working in different roles to complete a book based on fables. The theme we selected was anatomy. My role was to create four different spreads using my assigned fable and illustrate them with imagery from an anatomy textbook. I also created cross-stitch animals and two organs for the book. I developed my own cross-stitch patterns for the animals and collaborated with another student to create the organs.</p>
+        </div>
+        <div class="project-gallery">
+            <img src="../assets/F25_fable_blurb-mcclain.jpg"alt="Fable and Blurb book design spread">
+            <img src="../assets/F25_fable_blurb-mcclain_Page_3.jpg"alt="Fable and Blurb illustrated book page">
+            <img src="../assets/F25_fable_blurb-mcclain_Page_4.jpg" alt="Fable and Blurb additional book spread">
+        </div>
+    </section>
+<!-- Square Reduction Project -->
+    <section class="project-section">
+        <div class="project-text">
+            <h2>Square Reduction</h2>
+            <p> I was tasked to create a book based on the theme of square reduction. My role was to design the layout and create illustrations that represented the concept of reducing shapes to their most basic forms. We selected an object from our homes, and I chose my ceramic owl for this project.</p>
+            <a class="download-link"href="../assets/SquareReduction_SamanthaMcClain.pdf" download>Download Square Reduction (PDF)</a>
+        </div>
+        <div class="project-image">
+            <img src="../assets/SRCover.jpg"alt="Square Reduction book cover featuring a ceramic owl">
+        </div>
+    </section>
+</main>
 <!-- footer -->
 <footer class="footer">
     <nav class="footer-nav">
@@ -88,11 +100,11 @@
 <!-- social media -->
 <div class="social-links">
     <a href="https://www.instagram.com/seameme21/" target="_blank" rel="noopener noreferrer">
-        <img src="./assets/instagram.png" alt="Instagram"> </a>
+        <img src="../assets/instagram.png" alt="Instagram"> </a>
     <a href="https://www.figma.com/@samanthamcclain"target="_blank" rel="noopener noreferrer">
-        <img src="./assets/figma.png" alt="Figma"> </a>
+        <img src="../assets/figma.png" alt="Figma"> </a>
     <a href="https://www.linkedin.com/in/samantha-mcclain-873038149/" target="_blank" rel="noopener noreferrer">
-        <img src="./assets/linkedin.png" alt="LinkedIn"> </a>
+        <img src="../assets/linkedin.png" alt="LinkedIn"> </a>
 </div>
 <!-- copyright -->
 <div class="copyright">
