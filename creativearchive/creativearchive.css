@@ -1,0 +1,141 @@
+
+.archive-main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* introduction */
+.archive-intro {
+    padding: 65px 0 75px;
+    border-bottom: 1px solid #ccc;
+}
+.archive-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+.archive-intro h1 {
+    font-family: "Dai Banna SIL", serif;
+    font-size: 76px;
+    font-weight: 400;
+    margin: 35px 0 5px;
+}
+.archive-tagline {
+    font-family: "Dai Banna SIL", serif;
+    font-size: 25px;
+    font-style: italic;
+    margin: 0 0 20px;
+}
+.archive-subtitle {
+    font-family: "Dai Banna SIL", serif;
+    font-size: 25px;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+.archive-description {
+    max-width: 650px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+/* feature image */
+.archive-feature {
+    margin: 35px 0 0;
+}
+.archive-feature img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    display: block;
+}
+.archive-feature span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+/* archive collections */
+.archive-collections {
+    padding: 65px 0;
+    border-top: 1px solid #ccc;
+}
+.archive-heading {
+    margin-bottom: 30px;
+}
+.archive-heading h2 {
+    font-family: "Dai Banna SIL", serif;
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+.archive-heading p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+/* COLLECTION GRID */
+.archive-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 25px;
+}
+.archive-card a {
+    color: inherit;
+    text-decoration: none;
+}
+.archive-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.3s ease;
+}
+.archive-card a:hover img {
+    opacity: 0.8;
+}
+.archive-card-info {
+    padding-top: 12px;
+}
+.archive-card-info span {
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.archive-card-info h3 {
+    font-family: "Dai Banna SIL", serif;
+    font-size: 27px;
+    font-weight: 400;
+    margin: 8px 0;
+}
+.archive-card-info p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 450px;
+}
+/* responsive layout */
+@media (max-width: 1200px) {
+    .archive-main {
+        width: 88%;
+    }
+    .archive-meta {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .archive-intro {
+        padding: 45px 0 50px;
+    }
+    .archive-intro h1 {
+        font-size: 52px;
+    }
+    .archive-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .archive-collections {
+        padding: 45px 0;
+    }
+    .archive-meta {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
