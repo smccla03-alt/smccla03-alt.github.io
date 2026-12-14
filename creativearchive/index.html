@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,12 +15,10 @@
     <!-- JavaScript -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script>
-    $("document").ready(
-        () => {
-            $(".hamburger").click(() => $(".navbar").slideToggle());
-            $(".closex").click(() => $(".navbar").fadeOut());
-        }
-    )
+    $(document).ready(function() {
+        $(".hamburger").click(() => $(".navbar").slideToggle());
+        $(".closex").click(() => $(".navbar").fadeOut());
+    });
 </script>
 </head>
 <body>
@@ -69,10 +68,10 @@
             <a href="3d_design/index.html">
                 <img src="../assets/3d-design.png" alt="Three-dimensional design projects">
                 <div class="archive-card-info">
-                    <span>COLLECTION 01</span>
+                    <span class="collection-number">COLLECTION 01</span>
                     <h3>3D Design</h3>
                     <p>Three-dimensional artwork and digital experiments.</p>
-                    <span>EXPLORE COLLECTION →</span>
+                    <span class="collection-link">EXPLORE COLLECTION →</span>
                 </div>
             </a>
         </article>
@@ -80,10 +79,10 @@
             <a href="fiberarts/index.html">
                 <img src="../assets/fiber-arts.png" alt="Handmade fiber arts projects">
                 <div class="archive-card-info">
-                    <span>COLLECTION 02</span>
+                    <span lass="collection-number">COLLECTION 02</span>
                     <h3>Fiber Arts</h3>
                     <p>Crochet, knitting, and cross-stitch.</p>
-                    <span>EXPLORE COLLECTION →</span>
+                    <span class="collection-link">EXPLORE COLLECTION →</span>
                 </div>
             </a>
         </article>
@@ -91,10 +90,10 @@
             <a href="photography/index.html">
                 <img src="../assets/photography.png" alt="Photographic studies">
                 <div class="archive-card-info">
-                    <span>COLLECTION 03</span>
+                    <span lass="collection-number">COLLECTION 03</span>
                     <h3>Photography</h3>
                     <p>Photographic studies and visual observations.</p>
-                    <span>EXPLORE COLLECTION →</span>
+                    <span class="collection-link">EXPLORE COLLECTION →</span>
                 </div>
             </a>
         </article>
@@ -102,10 +101,10 @@
             <a href="visualstudies/index.html">
                 <img src="../assets/visual-studies.png" alt="Drawing and collage artwork">
                 <div class="archive-card-info">
-                    <span>COLLECTION 04</span>
+                    <span lass="collection-number">COLLECTION 04</span>
                     <h3>Visual Studies</h3>
                     <p>Drawing, collage, and artistic explorations.</p>
-                    <span>EXPLORE COLLECTION →</span>
+                    <span class="collection-link">EXPLORE COLLECTION →</span>
                 </div>
             </a>
         </article>
@@ -137,4 +136,5 @@
     <p>Copyright © 2026 Samantha McClain</p>
 </div>
 </footer>
+</body>
 </html>
